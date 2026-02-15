@@ -1,0 +1,418 @@
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: #e0e0ff;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+
+.auth-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: #e0e0ff;
+}
+
+.auth-form {
+  background: #d0d0ff;
+  padding: 32px 24px;
+  border-radius: 12px;
+  text-align: center;
+  width: 320px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.auth-form h2 {
+  margin: 0 0 20px 0;
+  color: #333;
+}
+
+.auth-form input {
+  padding: 12px;
+  font-size: 16px;
+  border: none;
+  border-radius: 8px;
+  background: #c0c0ff;
+}
+
+.auth-form button {
+  background: #8884d8;
+  color: white;
+  border: none;
+  padding: 12px;
+  font-size: 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 8px;
+}
+
+.auth-link {
+  margin-top: 16px;
+  font-size: 14px;
+  color: #666;
+}
+
+.auth-link a {
+  color: #8884d8;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.auth-link a:hover {
+  text-decoration: underline;
+  color: #6a5acd;
+}
+
+.app-layout {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.main-header {
+  background: #8884d8;
+  padding: 12px 20px;
+  color: white;
+  font-size: 18px;
+  font-weight: 500;
+}
+
+.main-nav {
+  display: flex;
+  justify-content: flex-end;
+  gap: 40px;
+  align-items: center;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.main-nav a,
+.main-nav button {
+  color: white;
+  text-decoration: none;
+  background: none;
+  border: none;
+  padding: 8px 0;
+  cursor: pointer;
+  font-size: inherit;
+}
+
+.main-nav a:hover,
+.main-nav button:hover {
+  color: #e0e0ff;
+}
+
+.main-content {
+  flex: 1;
+  padding: 20px;
+  background: #e0e0ff;
+}
+
+.analytics,
+.bookings {
+  margin: 20px auto;
+  width: 90%;
+  max-width: 1200px;
+  background: #d0d0ff;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  padding: 12px;
+  text-align: left;
+  border-bottom: 1px solid #bbb;
+}
+
+th {
+  background: #a0a0ff;
+  color: white;
+}
+
+td {
+  background: #e8e8ff;
+}
+
+.bookings th:first-child,
+.bookings td:first-child {
+  width: 50px;
+  text-align: center;
+  padding: 8px 0;
+}
+
+.add-header-btn {
+  background: none;
+  color: #8884d8;
+  border: none;
+  font-size: 28px;
+  font-weight: bold;
+  cursor: pointer;
+  line-height: 1;
+  padding: 0;
+  margin: 0;
+}
+
+.add-header-btn:hover {
+  color: #6a5acd;
+  transform: scale(1.15);
+}
+
+.delete-btn {
+  background: none;
+  color: #ff6b6b;
+  border: none;
+  font-size: 28px;
+  font-weight: bold;
+  cursor: pointer;
+  line-height: 1;
+  padding: 0;
+  margin: 0;
+}
+
+.delete-btn:hover {
+  color: #e55a5a;
+  transform: scale(1.15);
+}
+
+.modal {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: #d0d0ff;
+  padding: 24px;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.3);
+  width: 340px;
+  z-index: 1000;
+}
+
+.modal label {
+  display: block;
+  margin: 16px 0 6px;
+  font-weight: 500;
+  color: #444;
+}
+
+.modal input {
+  width: 100%;
+  padding: 10px;
+  font-size: 16px;
+  background: #c0c0ff;
+  border: none;
+  border-radius: 6px;
+  box-sizing: border-box;
+}
+
+.modal button {
+  margin-top: 16px;
+  width: 100%;
+  padding: 12px;
+  font-size: 16px;
+  border-radius: 8px;
+}
+
+.modal button[type="submit"] {
+  background: #8884d8;
+  color: white;
+}
+
+.modal button[type="button"] {
+  background: #aaa;
+  color: white;
+}
+
+.date-input {
+  width: 100%;
+  padding: 10px;
+  font-size: 16px;
+  background: #c0c0ff;
+  border: none;
+  border-radius: 6px;
+  box-sizing: border-box;
+  cursor: pointer;
+}
+
+.custom-calendar {
+  font-family: inherit;
+  border: 1px solid #8884d8;
+  border-radius: 10px;
+  background: #d0d0ff;
+  color: #333;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+.react-datepicker__header {
+  background: #8884d8;
+  border-bottom: none;
+  border-top-left-radius: 10px;
+  border-top-right-radius: 10px;
+}
+
+.react-datepicker__current-month,
+.react-datepicker__day-name {
+  color: white;
+}
+
+.react-datepicker__day {
+  color: #333;
+}
+
+.react-datepicker__day--selected,
+.react-datepicker__day--keyboard-selected {
+  background: #8884d8 !important;
+  color: white !important;
+  border-radius: 50%;
+}
+
+.react-datepicker__day:hover {
+  background: #a0a0ff;
+}
+
+.react-datepicker__triangle {
+  border-bottom-color: #8884d8 !important;
+}
+
+.modal-buttons {
+  display: flex;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.modal-buttons button {
+  flex: 1;
+  padding: 12px;
+  font-size: 16px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.modal-buttons button[type="submit"] {
+  background: #8884d8;
+  color: white;
+  border: none;
+}
+
+.modal-buttons button[type="button"] {
+  background: #aaa;
+  color: white;
+  border: none;
+}
+
+.react-datepicker__header {
+  position: relative !important;
+  padding: 16px 40px !important; 
+  height: auto !important;
+}
+
+.react-datepicker__current-month {
+  margin: 0 !important;
+  padding: 0 20px !important;    
+  font-size: 1.1rem !important;
+  white-space: nowrap;
+  text-align: center;
+  line-height: 1.4;
+}
+
+
+.react-datepicker__navigation {
+  top: 16px !important;         
+  width: 32px !important;
+  height: 32px !important;
+  line-height: 32px !important;
+  background: transparent !important;
+  border: none !important;
+}
+
+.react-datepicker__navigation--previous {
+  left: 10px !important;          
+}
+
+.react-datepicker__navigation--next {
+  right: 10px !important;         
+}
+
+.react-datepicker__navigation-icon {
+  top: 50% !important;
+  transform: translateY(-50%);
+  width: 12px !important;
+  height: 12px !important;
+  border-color: white !important;  
+}
+
+.react-datepicker__header {
+  min-height: 60px !important;
+}
+
+input[type="time"] {
+  width: 100%;
+  padding: 10px;
+  font-size: 16px;
+  background: #c0c0ff;
+  border: none;
+  border-radius: 6px;
+  box-sizing: border-box;
+  color: #333;
+}
+
+.analytics-layout {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 40px;
+  flex-wrap: wrap;
+  margin-top: 20px;
+}
+
+.chart-container {
+  flex: 2; 
+  min-width: 400px;
+  background: #e8e8ff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.stats-sidebar {
+  flex: 1;
+  min-width: 280px;
+  background: #c0c0ff;
+  padding: 24px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.stats-sidebar h3 {
+  margin-top: 0;
+  color: #444;
+  font-size: 1.4rem;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.stats-sidebar p {
+  margin: 16px 0;
+  font-size: 1.1rem;
+  line-height: 1.5;
+}
+
+.stats-sidebar strong {
+  color: #555;
+}
